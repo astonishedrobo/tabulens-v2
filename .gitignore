@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.streamlit/
+.tabulens_jobs/
+smart_table_ocr_output/
+best.pt
+*.log
+.DS_Store
